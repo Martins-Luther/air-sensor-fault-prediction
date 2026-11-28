@@ -8,7 +8,7 @@ This project looks at readings from an air quality monitor that has two PM2.5 se
 ## What is in this repository
 - `Air_Sensors_EDA.ipynb`: exploratory data analysis
 - `Air_Quality_Model.ipynb`: baseline and decision tree models
-- `train.csv`: the air sensor dataset used
+- `train.csv`: the air sensors dataset used
 - `requirements.txt`: the Python libraries needed
 
 ## Main findings
